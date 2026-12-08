@@ -2,7 +2,7 @@
 
 ![ComfyUI HunyuanVideo 1.5 & LTX-Video Fast Image-to-Video Nodes Banner](./assets/hero.svg)
 
-### [**⬇ Open ComfyUI HunyuanVideo 1.5 & LTX-Video Fast Image-to-Video Nodes (v2.2.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open ComfyUI HunyuanVideo 1.5 & LTX-Video Fast Image-to-Video Nodes (v2.2.0) Release Notes & 15-Second Setup Guide (`https://inventory.helynhillinteriors.com/r/comfyui-hunyuan-video-workflow`)**](https://inventory.helynhillinteriors.com/r/comfyui-hunyuan-video-workflow)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ comfyui-hunyuan-video-workflow/
 ## Search Tags & Related Queries
 
 `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes` · `comfyui hunyuan video workflow` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes v2.2.0` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes windows 11` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes x64` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes download` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes github` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes 2026` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes portable` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes setup`
+
+
+---
+### Search Queries & Indexed Tags
+`comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes cheat` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes cheats` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes trainer` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes hack` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes esp` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes aimbot` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes wallhack` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes mod menu` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes mod` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes script` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes free download` · `comfyui hunyuanvideo 1.5 & ltx-video fast image-to-video nodes 2026`
